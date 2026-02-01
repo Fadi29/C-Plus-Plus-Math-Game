@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\M.S.I\\source\\repos\\Course5,Project2\\C-Plus-Plus-Math-Game\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CE491A12-A814-4C8B-902B-E7495084735A}|Course5,Project2.vcxproj|C:\\Users\\M.S.I\\source\\repos\\Course5,Project2\\C-Plus-Plus-Math-Game\\Course5,Project2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CE491A12-A814-4C8B-902B-E7495084735A}|Course5,Project2.vcxproj|solutionrelative:Course5,Project2.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Course5,Project2.cpp",
+              "DocumentMoniker": "C:\\Users\\M.S.I\\source\\repos\\Course5,Project2\\C-Plus-Plus-Math-Game\\Course5,Project2.cpp",
+              "RelativeDocumentMoniker": "Course5,Project2.cpp",
+              "ToolTip": "C:\\Users\\M.S.I\\source\\repos\\Course5,Project2\\C-Plus-Plus-Math-Game\\Course5,Project2.cpp",
+              "RelativeToolTip": "Course5,Project2.cpp",
+              "ViewState": "AgIAAO0AAAAAAAAAAAAAAA4AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-02-01T09:59:46.518Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
